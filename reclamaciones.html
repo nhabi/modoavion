@@ -1,0 +1,51 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Libro de Reclamaciones · Modo Avión</title>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=IBM+Plex+Mono:wght@500&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#F4F1EA;color:#14122B;font-family:'Space Grotesk',sans-serif}
+.w{max-width:720px;margin:0 auto;padding:40px 20px 80px}
+h1{font-family:'Archivo Black',sans-serif;font-weight:400;font-size:clamp(32px,6vw,48px);letter-spacing:-.04em;margin:8px 0 6px}
+.k{font-family:'IBM Plex Mono',monospace;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#FF5B4A}
+fieldset{border:0;border-top:2px solid #14122B;margin:28px 0 0;padding:16px 0 0}
+legend{font-family:'IBM Plex Mono',monospace;font-size:12px;letter-spacing:.12em;text-transform:uppercase;padding-right:10px}
+label{display:block;font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.1em;text-transform:uppercase;margin:14px 0 6px}
+input,textarea,select{width:100%;box-sizing:border-box;border:2px solid #14122B;background:#fff;padding:11px 12px;font:16px 'Space Grotesk',sans-serif;color:#14122B;border-radius:0}
+.r{display:flex;gap:20px;flex-wrap:wrap}.r label{display:flex;align-items:center;gap:8px;text-transform:none;font:500 16px 'Space Grotesk',sans-serif;letter-spacing:0}
+.r input{width:auto}
+button{margin-top:28px;min-height:52px;padding:0 30px;border:0;border-radius:99px;background:#14122B;color:#F4F1EA;font:700 16px 'Space Grotesk',sans-serif;cursor:pointer}
+small{display:block;margin-top:18px;line-height:1.6;font-size:13px}
+a{color:#14122B}
+</style></head><body><div class="w">
+<a href="./">← Volver a la tienda</a>
+<div class="k" style="margin-top:28px">Modo Avión</div>
+<h1>Libro de Reclamaciones</h1>
+<p style="margin:0;line-height:1.55">Conforme al Código de Protección y Defensa del Consumidor. Responderemos en un plazo máximo de 15 días hábiles.</p>
+<p style="font-family:'IBM Plex Mono',monospace;font-size:12px;letter-spacing:.06em;line-height:1.7">PROVEEDOR: <span id="prov">NATHALY HABICH</span> · RUC <span id="ruc">10461231514</span> · <span id="dir">MANUEL TELAYA 1, LIMA</span></p>
+<form id="lr" action="https://formsubmit.co/hola@nathalyhabich.me" method="POST">
+<input type="hidden" name="_subject" value="Libro de Reclamaciones · Modo Avión">
+<input type="hidden" name="_template" value="table"><input type="hidden" name="_captcha" value="false">
+<input type="hidden" name="_next" id="next" value="">
+<fieldset><legend>1. Tus datos</legend>
+<label for="a">Nombre completo</label><input id="a" name="Nombre" required>
+<label for="b">DNI / CE</label><input id="b" name="Documento" required>
+<label for="c">Domicilio</label><input id="c" name="Domicilio" required>
+<label for="d">Teléfono</label><input id="d" name="Telefono" type="tel" required>
+<label for="e">Correo</label><input id="e" name="Correo" type="email" required>
+<label for="f">Si eres menor de edad: nombre del padre, madre o apoderado</label><input id="f" name="Apoderado">
+</fieldset>
+<fieldset><legend>2. Producto</legend>
+<label for="g">Producto (cuaderno o pack)</label><input id="g" name="Producto" required>
+<label for="h">Monto pagado (S/)</label><input id="h" name="Monto" inputmode="decimal" required>
+<label for="i">N° de operación o fecha de compra</label><input id="i" name="Operacion">
+</fieldset>
+<fieldset><legend>3. Detalle</legend>
+<div class="r"><label><input type="radio" name="Tipo" value="Reclamo" required> Reclamo <span style="opacity:.7">(disconformidad con el producto)</span></label>
+<label><input type="radio" name="Tipo" value="Queja"> Queja <span style="opacity:.7">(disconformidad con la atención)</span></label></div>
+<label for="j">Detalle</label><textarea id="j" name="Detalle" rows="5" required></textarea>
+<label for="k">Pedido (qué solicitas)</label><textarea id="k" name="Pedido" rows="3" required></textarea>
+</fieldset>
+<button type="submit">Enviar</button>
+<small>Recibirás una copia de tu registro en tu correo. La formulación del reclamo no impide acudir a otras vías de solución de controversias ni es requisito previo para interponer una denuncia ante el INDECOPI.</small>
+</form>
+<script>try{document.getElementById("next").value=location.href.replace(/reclamaciones\.html.*$/,"")+"reclamaciones.html?enviado=1";if(location.search.includes("enviado"))document.getElementById("lr").outerHTML='<p style="font-family:Archivo Black,sans-serif;font-size:26px;margin-top:30px">Recibimos tu registro. Te responderemos por correo.</p>'}catch(e){}</script>
+</div></body></html>
